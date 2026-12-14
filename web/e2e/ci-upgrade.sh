@@ -4,7 +4,7 @@ DIR=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )
 ROOT=$( cd "${DIR}/../.." && pwd )
 
 NAME=audiobookshelf
-export PLAYWRIGHT_DOMAIN="${PLAYWRIGHT_DOMAIN:-bookworm.com}"
+export PLAYWRIGHT_DOMAIN="${PLAYWRIGHT_DOMAIN:-trixie.com}"
 export PLAYWRIGHT_USER="${PLAYWRIGHT_USER:-user}"
 export PLAYWRIGHT_PASSWORD="${PLAYWRIGHT_PASSWORD:-Password1}"
 export PLAYWRIGHT_PROJECT=desktop
